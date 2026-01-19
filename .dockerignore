@@ -1,0 +1,11 @@
+Dockerfile
+Dockerfile.python
+proxy.yaml
+README.md
+schema.pdf
+.git
+.env
+compose.yml
+./haproxy
+./nginx
+.gitignore
