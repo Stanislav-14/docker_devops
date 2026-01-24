@@ -41,7 +41,7 @@ services:
       - DB_NAME=${MYSQL_DATABASE}
       - DB_USER=${MYSQL_USER}
       - DB_PASSWORD=${MYSQL_PASSWORD}
-      - TABLE_NAME=apptable
+      - TABLE_NAME=${MYSQL_TABLE_NAME}
     networks:
       backend:
         ipv4_address: 172.20.0.5

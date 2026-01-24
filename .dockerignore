@@ -1,11 +1,13 @@
-Dockerfile
+./haproxy
+./nginx
+./img
+./my_app_runc
 Dockerfile.python
 proxy.yaml
-README.md
-schema.pdf
 .git
 .env
 compose.yml
-./haproxy
-./nginx
 .gitignore
+compose_run.sh
+main copy.py
+ANSWER.md
